@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# 変数ファイル（秘密情報を含む可能性があるため除外）
+*.tfvars
+!terraform.tfvars.example
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
